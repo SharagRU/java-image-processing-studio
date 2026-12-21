@@ -36,3 +36,4 @@ The CLI is an optional learning/demo entry point; the web app is the easiest way
 - Crop uses pixel coordinates from the top-left.
 - Boundary detection uses a simple 3×3 Laplacian-style edge kernel.
 - For a production deployment, add upload-size limits, stronger validation, and user-friendly exception handling.
+- You can access my website in https://java-image-processing-studio-1.onrender.com/ deployed one
