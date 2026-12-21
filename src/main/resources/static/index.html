@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Java Image Processing Studio</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo">IP</span><div><b>Image Processing Studio</b><small>Powered by Java</small></div></div><span class="status"><i></i> Java engine</span></header>
+<main>
+  <section class="intro"><p class="eyebrow">YOUR CREATIVE WORKSPACE</p><h1>Transform images.<br><em>Understand pixels.</em></h1><p>Upload an image and explore 12 classic image-processing operations, powered by a Java backend.</p></section>
+  <section class="workspace">
+    <aside class="tools">
+      <div class="panel-title"><span>OPERATIONS</span><small>12 TOOLS</small></div>
+      <div class="tool-grid">
+        <button data-op="grayscale"><b>01</b><span>Grayscale</span></button>
+        <button data-op="clockwise"><b>02</b><span>Rotate CW</span></button>
+        <button data-op="anticlockwise"><b>03</b><span>Rotate CCW</span></button>
+        <button data-op="brightness"><b>04</b><span>Brightness</span></button>
+        <button data-op="flip"><b>05</b><span>Flip image</span></button>
+        <button data-op="blur"><b>06</b><span>Blur</span></button>
+        <button data-op="crop"><b>07</b><span>Crop</span></button>
+        <button data-op="edges"><b>08</b><span>Boundary detect</span></button>
+        <button data-op="invert"><b>09</b><span>Invert colors</span></button>
+        <button data-op="custom"><b>10</b><span>Custom filter</span></button>
+      </div>
+      <div class="utility">
+        <button id="save" class="utility-btn">↓ <span>Save image</span></button>
+        <button id="restore" class="utility-btn">↺ <span>Restore original</span></button>
+      </div>
+    </aside>
+    <section class="canvas-panel">
+      <div class="canvas-head"><div><b>IMAGE CANVAS</b><small id="imageInfo">No image selected</small></div><label class="upload-btn" for="file">＋ Upload image</label><input id="file" type="file" accept="image/*" hidden></div>
+      <div class="canvas" id="canvas"><div class="empty"><div class="upload-icon">↥</div><h3>Drop an image here</h3><p>or choose an image from your computer</p><label for="file" class="choose-btn">Choose image</label><small>PNG, JPG, WEBP supported</small></div><img id="preview" alt="Your image preview"></div>
+      <div class="canvas-foot"><span id="message">Waiting for an image</span><span>OUTPUT · PNG</span></div>
+    </section>
+  </section>
+  <footer>IMAGE PROCESSING PROJECT <span>Built with Java · Spring Boot · HTML · CSS · JS</span></footer>
+</main>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="close">×</button><p class="eyebrow">OPERATION SETTINGS</p><h2 id="modalTitle">Adjust image</h2><div id="modalFields"></div><button class="apply" id="apply">Apply operation →</button></div></div>
+<script src="app.js"></script>
+</body></html>
